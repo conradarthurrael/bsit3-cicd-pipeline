@@ -11,7 +11,7 @@ steps:
 # Stage 1: Checkout Source Code
 - name: Checkout Repository
 uses: actions/checkout@v4
-# Stage 2: Build & Environment Setup
+
 - name: Set up Python
 uses: actions/setup-python@v5
 with:
